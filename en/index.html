@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow"><!-- TESTVERSIE: weghalen bij livegang -->
+  <title>Galactic Miniatures | Painted Star Wars: Legion miniatures</title>
+  <meta name="description" content="Hobbyist miniature painter specializing in Star Wars: Legion and the Grand Army of the Republic. Commissions, display pieces and store display cases.">
+  <meta property="og:title" content="Galactic Miniatures">
+  <meta property="og:description" content="Painted Star Wars: Legion miniatures: commissions and display pieces for players and game stores.">
+  <meta property="og:image" content="https://galactic-miniatures-test.netlify.app/img/at-rt-212th.jpg">
+  <meta property="og:type" content="website">
+  <link rel="alternate" hreflang="nl" href="/">
+  <link rel="alternate" hreflang="en" href="/en/">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="logo">
+      <img src="../img/favicon.svg" alt="" width="32" height="32">
+      <span>Galactic <b>Miniatures</b></span>
+    </a>
+    <div class="nav-right">
+      <div class="lang" aria-label="Taal / Language">
+        <a href="../" hreflang="nl" lang="nl">NL</a>
+        <a href="./" class="active" hreflang="en" lang="en">EN</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+    <nav class="nav-links">
+      <a href="#over">About</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#diensten">Services</a>
+      <a href="#winkels">Stores</a>
+      <a href="#contact" class="btn btn-small">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Star Wars: Legion · Grand Army of the Republic</p>
+        <h1>Your Republic forces<br><span class="glow">ready for battle</span></h1>
+        <p class="lead">Hand-painted miniatures. From battle-ready squads to eye-catching display pieces.</p>
+        <div class="hero-cta">
+          <a href="#portfolio" class="btn">View portfolio</a>
+          <a href="#contact" class="btn btn-ghost">Request a commission</a>
+        </div>
+      </div>
+      <div class="hero-img reveal">
+        <img src="../img/at-rt-212th.jpg" alt="Painted AT-RT walker with a 212th Attack Battalion clone trooper on a red desert base" width="1151" height="1600">
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="over" class="section about">
+      <div class="about-img reveal">
+        <img src="../img/212th-clone-troopers.jpg" alt="Three painted clone troopers in white and orange 212th armor" loading="lazy" width="1600" height="1106">
+      </div>
+      <div class="about-text reveal">
+        <p class="eyebrow">About me</p>
+        <h2>Welcome!</h2>
+        <p>I’m a hobbyist miniature painter with a passion for <strong>Star Wars: Legion</strong>, specifically the <strong>Grand Army of the Republic</strong>.</p>
+        <p>What started as a personal hobby has grown into something I love sharing with other players. Alongside painting my own collection, I also take on commissions to help bring your Republic forces to the tabletop — and of course I’m happy to paint other factions on request.</p>
+        <p>Feel free to explore my work and get in touch if you have a project in mind!</p>
+        <ul class="stats">
+          <li><b>GAR</b><span>specialty, other factions on request</span></li>
+          <li><b>100%</b><span>hand-painted</span></li>
+          <li><b>Themed</b><span>bases &amp; weathering</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Portfolio</p>
+        <h2>From the workbench</h2>
+        <p>Click a photo to view it full size.</p>
+      </div>
+      <div class="gallery">
+        <figure class="tile tall reveal" data-full="../img/at-rt-212th.jpg">
+          <img src="../img/at-rt-212th.jpg" alt="AT-RT walker, 212th Attack Battalion" loading="lazy">
+          <figcaption>AT-RT · 212th Attack Battalion</figcaption>
+        </figure>
+        <figure class="tile wide reveal" data-full="../img/barc-speeder-lichtzwaard.jpg">
+          <img src="../img/barc-speeder-lichtzwaard.jpg" alt="BARC speeder with a Jedi and a glowing lightsaber" loading="lazy">
+          <figcaption>BARC speeder · lightsaber glow</figcaption>
+        </figure>
+        <figure class="tile reveal" data-full="../img/212th-clone-troopers.jpg">
+          <img src="../img/212th-clone-troopers.jpg" alt="Clone troopers of the 212th" loading="lazy">
+          <figcaption>Clone troopers · 212th</figcaption>
+        </figure>
+        <figure class="tile reveal" data-full="../img/barc-speeder-blauw.jpg">
+          <img src="../img/barc-speeder-blauw.jpg" alt="BARC speeder with a Jedi in blue tones" loading="lazy">
+          <figcaption>BARC speeder · Jedi General</figcaption>
+        </figure>
+        <figure class="tile wide reveal" data-full="../img/clone-commandos.jpg">
+          <img src="../img/clone-commandos.jpg" alt="Four weathered clone commandos" loading="lazy">
+          <figcaption>Clone commandos · weathering</figcaption>
+        </figure>
+        <figure class="tile reveal" data-full="../img/tx-130-detail.jpg">
+          <img src="../img/tx-130-detail.jpg" alt="Detail of a TX-130 tank with a clone in the hatch" loading="lazy">
+          <figcaption>TX-130 · detail</figcaption>
+        </figure>
+        <figure class="tile wide reveal" data-full="../img/212th-squad-hologram.jpg">
+          <img src="../img/212th-squad-hologram.jpg" alt="Four 212th clone troopers, one holding a hologram" loading="lazy">
+          <figcaption>212th squad · hologram</figcaption>
+        </figure>
+        <figure class="tile tall reveal" data-full="../img/clone-commander-212th.jpg">
+          <img src="../img/clone-commander-212th.jpg" alt="212th clone commander with two blasters" loading="lazy">
+          <figcaption>Clone commander · 212th</figcaption>
+        </figure>
+        <figure class="tile wide reveal" data-full="../img/tx-130-zijaanzicht.jpg">
+          <img src="../img/tx-130-zijaanzicht.jpg" alt="TX-130 tank in red and white, side view with weathering" loading="lazy">
+          <figcaption>TX-130 · side view</figcaption>
+        </figure>
+        <figure class="tile reveal" data-full="../img/tx-130-vooraanzicht.jpg">
+          <img src="../img/tx-130-vooraanzicht.jpg" alt="TX-130 tank from the front on a desert base" loading="lazy">
+          <figcaption>TX-130 · front view</figcaption>
+        </figure>
+        <figure class="tile wide reveal" data-full="../img/212th-troopers-duo.jpg">
+          <img src="../img/212th-troopers-duo.jpg" class="pos-top" alt="Two 212th clone troopers, one pointing ahead" loading="lazy">
+          <figcaption>212th · troopers</figcaption>
+        </figure>
+      </div>
+      <p class="center reveal">
+        <a class="btn btn-ghost" href="https://www.instagram.com/galactic.miniatures/" target="_blank" rel="noopener">More on Instagram @galactic.miniatures</a>
+      </p>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="diensten" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Services</p>
+        <h2>What I can do for you</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-icon">⚔️</div>
+          <h3>Commissions</h3>
+          <p>I help other players get their Republic forces tabletop-ready. From a single unit to a complete army list, in your legion colors. I’m also happy to paint other factions on request.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">🏆</div>
+          <h3>Display pieces</h3>
+          <p>I love creating eye-catching display pieces: extra attention to detail, effects like glowing lightsabers, and themed bases.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">🏪</div>
+          <h3>Store displays</h3>
+          <p>Teaming up with local game stores to showcase painted miniatures in their display cases and inspire players.</p>
+        </article>
+      </div>
+
+      <ol class="steps reveal">
+        <li><b>1. Contact</b><span>Tell me what you’d like painted.</span></li>
+        <li><b>2. Agreement</b><span>We discuss style, colors, timeline and price.</span></li>
+        <li><b>3. Painting</b><span>You get progress photos along the way.</span></li>
+        <li><b>4. Tabletop</b><span>Your troops are ready for battle.</span></li>
+      </ol>
+    </section>
+
+    <!-- STORES -->
+    <section id="winkels" class="section shops">
+      <div class="shops-inner reveal">
+        <p class="eyebrow">For game stores</p>
+        <h2>A display case that stops players in their tracks</h2>
+        <p>I’m a hobbyist miniature painter specializing in Star Wars: Legion, with a strong focus on the Grand Army of the Republic. I love creating eye-catching display pieces and would be thrilled to collaborate with <strong>local game stores</strong> to showcase painted miniatures in their display cases.</p>
+        <p>Take a look at my portfolio, and feel free to reach out if you’d like to discuss a commission or a store display!</p>
+        <a href="#contact" class="btn" data-subject="Store display">Discuss a store display</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="section-head reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Have a project in mind?</h2>
+        <p>Fill in the form or send an email directly. I’ll get back to you as soon as possible.</p>
+      </div>
+      <div class="contact-grid">
+        <form id="contact-form" class="form reveal" novalidate>
+          <div class="row">
+            <label>Name<input type="text" name="naam" required autocomplete="name"></label>
+            <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          </div>
+          <label>Subject
+            <select name="onderwerp">
+              <option>Commission</option>
+              <option>Display piece</option>
+              <option>Store display</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label>Message<textarea name="bericht" rows="6" required placeholder="Which miniatures, which colors/legion, preferred timeline..."></textarea></label>
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="btn">Send message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <aside class="contact-side reveal">
+          <div class="contact-item">
+            <span class="ci-label">Email</span>
+            <a id="email-link" href="#">email address coming soon</a>
+          </div>
+          <div class="contact-item">
+            <span class="ci-label">Instagram</span>
+            <a href="https://www.instagram.com/galactic.miniatures/" target="_blank" rel="noopener">@galactic.miniatures</a>
+          </div>
+          <img src="../img/clone-commandos.jpg" alt="" loading="lazy">
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Galactic Miniatures · Hand-painted</p>
+    <p class="disclaimer">This is a fan site by a hobbyist painter and is not affiliated with Lucasfilm Ltd., Disney or Atomic Mass Games. Star Wars and Star Wars: Legion are trademarks of their respective owners.</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" aria-label="Close">✕</button>
+    <button class="lb-prev" aria-label="Previous">‹</button>
+    <img alt="">
+    <button class="lb-next" aria-label="Next">›</button>
+    <p class="lb-caption"></p>
+  </div>
+
+  <script src="../config.js"></script>
+  <script src="../script.js"></script>
+</body>
+</html>
