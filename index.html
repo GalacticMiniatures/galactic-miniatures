@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow"><!-- TESTVERSIE: weghalen bij livegang -->
+  <title>Galactic Miniatures | Beschilderde Star Wars: Legion miniaturen</title>
+  <meta name="description" content="Hobbymatige miniatuurschilder gespecialiseerd in Star Wars: Legion en de Grand Army of the Republic. Commissies, displaystukken en vitrines voor spellenwinkels.">
+  <meta property="og:title" content="Galactic Miniatures">
+  <meta property="og:description" content="Beschilderde Star Wars: Legion miniaturen: commissies en displaystukken voor spelers en spellenwinkels.">
+  <meta property="og:image" content="https://galactic-miniatures-test.netlify.app/img/at-rt-212th.jpg">
+  <meta property="og:type" content="website">
+  <link rel="alternate" hreflang="nl" href="/">
+  <link rel="alternate" hreflang="en" href="/en/">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+
+  <header class="nav" id="nav">
+    <a href="#top" class="logo">
+      <img src="img/favicon.svg" alt="" width="32" height="32">
+      <span>Galactic <b>Miniatures</b></span>
+    </a>
+    <div class="nav-right">
+      <div class="lang" aria-label="Taal / Language">
+        <a href="./" class="active" hreflang="nl" lang="nl">NL</a>
+        <a href="en/" hreflang="en" lang="en">EN</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+    <nav class="nav-links">
+      <a href="#over">Over mij</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#diensten">Diensten</a>
+      <a href="#winkels">Winkels</a>
+      <a href="#contact" class="btn btn-small">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Star Wars: Legion · Grand Army of the Republic</p>
+        <h1>Jouw Republic-troepen<br><span class="glow">klaar voor de strijd</span></h1>
+        <p class="lead">Met de hand beschilderde miniaturen. Van gevechtsklare squads tot opvallende displaystukken.</p>
+        <div class="hero-cta">
+          <a href="#portfolio" class="btn">Bekijk portfolio</a>
+          <a href="#contact" class="btn btn-ghost">Vraag een commissie aan</a>
+        </div>
+      </div>
+      <div class="hero-img reveal">
+        <img src="img/at-rt-212th.jpg" alt="Beschilderde AT-RT walker met clone trooper van het 212th Attack Battalion op een rode woestijnbasis" width="1151" height="1600">
+      </div>
+    </section>
+
+    <!-- OVER MIJ -->
+    <section id="over" class="section about">
+      <div class="about-img reveal">
+        <img src="img/212th-clone-troopers.jpg" alt="Drie beschilderde clone troopers in wit-oranje 212th bepantsering" loading="lazy" width="1600" height="1106">
+      </div>
+      <div class="about-text reveal">
+        <p class="eyebrow">Over mij</p>
+        <h2>Welkom!</h2>
+        <p>Ik ben een hobbymatige miniatuurschilder met een passie voor <strong>Star Wars: Legion</strong>, en dan vooral de <strong>Grand Army of the Republic</strong>.</p>
+        <p>Wat begon als een persoonlijke hobby, is uitgegroeid tot iets wat ik graag deel met andere spelers. Naast het schilderen van mijn eigen collectie neem ik ook opdrachten aan om jouw Republic-troepen naar de speltafel te brengen — en andere factions schilder ik uiteraard ook graag op aanvraag.</p>
+        <p>Kijk gerust rond en neem contact op als je een project in gedachten hebt!</p>
+        <ul class="stats">
+          <li><b>GAR</b><span>specialisatie, andere factions op aanvraag</span></li>
+          <li><b>100%</b><span>handwerk</span></li>
+          <li><b>Thema</b><span>bases &amp; weathering</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Portfolio</p>
+        <h2>Uit de werkplaats</h2>
+        <p>Klik op een foto om hem groot te bekijken.</p>
+      </div>
+      <div class="gallery">
+        <figure class="tile tall reveal" data-full="img/at-rt-212th.jpg">
+          <img src="img/at-rt-212th.jpg" alt="AT-RT walker, 212th Attack Battalion" loading="lazy">
+          <figcaption>AT-RT · 212th Attack Battalion</figcaption>
+        </figure>
+        <figure class="tile wide reveal" data-full="img/barc-speeder-lichtzwaard.jpg">
+          <img src="img/barc-speeder-lichtzwaard.jpg" alt="BARC speeder met Jedi en gloeiend lichtzwaard" loading="lazy">
+          <figcaption>BARC speeder · lichtzwaard-effect</figcaption>
+        </figure>
+        <figure class="tile reveal" data-full="img/212th-clone-troopers.jpg">
+          <img src="img/212th-clone-troopers.jpg" alt="Clone troopers van het 212th" loading="lazy">
+          <figcaption>Clone troopers · 212th</figcaption>
+        </figure>
+        <figure class="tile reveal" data-full="img/barc-speeder-blauw.jpg">
+          <img src="img/barc-speeder-blauw.jpg" alt="BARC speeder met Jedi in blauwe tinten" loading="lazy">
+          <figcaption>BARC speeder · Jedi General</figcaption>
+        </figure>
+        <figure class="tile wide reveal" data-full="img/clone-commandos.jpg">
+          <img src="img/clone-commandos.jpg" alt="Vier clone commandos met weathering" loading="lazy">
+          <figcaption>Clone commandos · weathering</figcaption>
+        </figure>
+        <figure class="tile reveal" data-full="img/tx-130-detail.jpg">
+          <img src="img/tx-130-detail.jpg" alt="Detail van een TX-130 tank met clone in de koepel" loading="lazy">
+          <figcaption>TX-130 · detail</figcaption>
+        </figure>
+        <figure class="tile wide reveal" data-full="img/212th-squad-hologram.jpg">
+          <img src="img/212th-squad-hologram.jpg" alt="Vier clone troopers van het 212th, één met een hologram" loading="lazy">
+          <figcaption>212th squad · hologram</figcaption>
+        </figure>
+        <figure class="tile tall reveal" data-full="img/clone-commander-212th.jpg">
+          <img src="img/clone-commander-212th.jpg" alt="Clone commander van het 212th met twee blasters" loading="lazy">
+          <figcaption>Clone commander · 212th</figcaption>
+        </figure>
+        <figure class="tile wide reveal" data-full="img/tx-130-zijaanzicht.jpg">
+          <img src="img/tx-130-zijaanzicht.jpg" alt="TX-130 tank in rood-wit van opzij, met weathering" loading="lazy">
+          <figcaption>TX-130 · zijaanzicht</figcaption>
+        </figure>
+        <figure class="tile reveal" data-full="img/tx-130-vooraanzicht.jpg">
+          <img src="img/tx-130-vooraanzicht.jpg" alt="TX-130 tank van voren op een woestijnbasis" loading="lazy">
+          <figcaption>TX-130 · vooraanzicht</figcaption>
+        </figure>
+        <figure class="tile wide reveal" data-full="img/212th-troopers-duo.jpg">
+          <img src="img/212th-troopers-duo.jpg" class="pos-top" alt="Twee clone troopers van het 212th, één wijst vooruit" loading="lazy">
+          <figcaption>212th · troopers</figcaption>
+        </figure>
+      </div>
+      <p class="center reveal">
+        <a class="btn btn-ghost" href="https://www.instagram.com/galactic.miniatures/" target="_blank" rel="noopener">Meer op Instagram @galactic.miniatures</a>
+      </p>
+    </section>
+
+    <!-- DIENSTEN -->
+    <section id="diensten" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Diensten</p>
+        <h2>Wat ik voor je kan doen</h2>
+      </div>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-icon">⚔️</div>
+          <h3>Commissies</h3>
+          <p>Ik help andere spelers hun Republic-troepen speltafelklaar te maken. Van één unit tot een complete legerlijst, in jouw legioenkleuren. Andere factions schilder ik ook graag op aanvraag.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">🏆</div>
+          <h3>Displaystukken</h3>
+          <p>Ik maak graag opvallende displaystukken: extra aandacht voor details, effecten zoals gloeiende lichtzwaarden en thematische bases.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon">🏪</div>
+          <h3>Winkelvitrines</h3>
+          <p>Samen met lokale spellenwinkels beschilderde miniaturen laten zien in hun vitrines, om spelers te inspireren.</p>
+        </article>
+      </div>
+
+      <ol class="steps reveal">
+        <li><b>1. Contact</b><span>Vertel wat je wilt laten schilderen.</span></li>
+        <li><b>2. Afspraken</b><span>We bespreken stijl, kleuren, planning en prijs.</span></li>
+        <li><b>3. Schilderen</b><span>Je krijgt tussendoor foto's van de voortgang.</span></li>
+        <li><b>4. Op tafel</b><span>Je troepen zijn klaar voor de strijd.</span></li>
+      </ol>
+    </section>
+
+    <!-- WINKELS -->
+    <section id="winkels" class="section shops">
+      <div class="shops-inner reveal">
+        <p class="eyebrow">Voor spellenwinkels</p>
+        <h2>Een vitrine die spelers stil laat staan</h2>
+        <p>Ik ben gespecialiseerd in Star Wars: Legion, met een sterke focus op de Grand Army of the Republic. Ik vind het fantastisch om opvallende displaystukken te maken en zou het geweldig vinden om samen te werken met <strong>lokale spellenwinkels</strong>, om beschilderde miniaturen in hun vitrines te laten zien.</p>
+        <p>Bekijk mijn portfolio en neem gerust contact op als je een commissie of een winkeldisplay wilt bespreken!</p>
+        <a href="#contact" class="btn" data-subject="Winkeldisplay">Bespreek een winkeldisplay</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="section-head reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Heb je een project in gedachten?</h2>
+        <p>Vul het formulier in of stuur direct een e-mail. Ik reageer zo snel mogelijk.</p>
+      </div>
+      <div class="contact-grid">
+        <form id="contact-form" class="form reveal" novalidate>
+          <div class="row">
+            <label>Naam<input type="text" name="naam" required autocomplete="name"></label>
+            <label>E-mail<input type="email" name="email" required autocomplete="email"></label>
+          </div>
+          <label>Onderwerp
+            <select name="onderwerp">
+              <option>Commissie</option>
+              <option>Displaystuk</option>
+              <option>Winkeldisplay</option>
+              <option>Iets anders</option>
+            </select>
+          </label>
+          <label>Bericht<textarea name="bericht" rows="6" required placeholder="Welke miniaturen, welke kleuren/legioen, gewenste planning..."></textarea></label>
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button type="submit" class="btn">Verstuur bericht</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <aside class="contact-side reveal">
+          <div class="contact-item">
+            <span class="ci-label">E-mail</span>
+            <a id="email-link" href="#">e-mailadres volgt</a>
+          </div>
+          <div class="contact-item">
+            <span class="ci-label">Instagram</span>
+            <a href="https://www.instagram.com/galactic.miniatures/" target="_blank" rel="noopener">@galactic.miniatures</a>
+          </div>
+          <img src="img/clone-commandos.jpg" alt="" loading="lazy">
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Galactic Miniatures · Met de hand beschilderd</p>
+    <p class="disclaimer">Dit is een fansite van een hobbyschilder en is niet verbonden aan Lucasfilm Ltd., Disney of Atomic Mass Games. Star Wars en Star Wars: Legion zijn handelsmerken van hun respectievelijke eigenaren.</p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lb-close" aria-label="Sluiten">✕</button>
+    <button class="lb-prev" aria-label="Vorige">‹</button>
+    <img alt="">
+    <button class="lb-next" aria-label="Volgende">›</button>
+    <p class="lb-caption"></p>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
