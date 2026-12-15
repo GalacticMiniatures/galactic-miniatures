@@ -203,3 +203,10 @@ h3 { font-size: 1.1rem; margin: 12px 0 8px; }
   .form .row, .steps { grid-template-columns: 1fr; }
   .tile figcaption { transform: none; }
 }
+
+/* FAQ */
+.faq-list { max-width: 820px; margin: 0 auto; display: grid; gap: 12px; }
+.faq-list details { border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; background: rgba(255,255,255,.02); }
+.faq-list summary { cursor: pointer; font-weight: 600; color: var(--text); }
+.faq-list summary:hover { color: var(--accent); }
+.faq-list p { color: var(--muted); margin: 12px 0 4px; line-height: 1.6; }
